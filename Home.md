@@ -5,8 +5,12 @@
 - [Major Version Changes](https://github.com/Preponderous-Software/Ponder/wiki/Major-Version-Changes) (coming soon)
 - [Releases](https://github.com/Preponderous-Software/Ponder/releases)
 
-## Project Planning
+# Useful Links For Developers
 - [Notes for Developers](https://github.com/Preponderous-Software/Ponder/wiki/Developer-Notes) (coming soon)
+- [Configuration w/ Maven & IntelliJ](https://github.com/Preponderous-Software/Ponder/wiki/Configuring-the-API-with-Maven-&-IntelliJ)
+- [Projects](https://github.com/Preponderous-Software/Ponder/wiki/Projects)
+
+## Project Planning
 - [Known Bugs](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 - [Planned Features](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3AEpic)
 - [Planned Improvements](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3Aimprovement)
