@@ -9,7 +9,7 @@ The API can be downloaded [here](https://github.com/Preponderous-Software/Ponder
 2) Add this to your pom.xml in the dependencies section:
 >
     <dependency>
-      <groupId>dansplugins</groupId>
+      <groupId>preponderous</groupId>
       <artifactId>Ponder</artifactId>
       <version>(version)</version>
       <scope>system</scope>
