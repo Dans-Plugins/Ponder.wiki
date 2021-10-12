@@ -2,7 +2,7 @@
 This API is not recommended for public use, yet.
 
 # Download
-The API can be downloaded here.
+The API can be downloaded [here](https://github.com/Preponderous-Software/Ponder/releases).
 
 # Adding the JAR to a Maven project in IntelliJ
 1) Copy the JAR into a folder in your project.
