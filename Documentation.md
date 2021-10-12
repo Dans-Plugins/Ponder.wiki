@@ -16,8 +16,6 @@ The API can be downloaded [here](https://github.com/Preponderous-Software/Ponder
       <systemPath>${project.basedir}/(path-to-JAR)/Ponder-(version).jar</systemPath>
     </dependency>
 
-![](https://i.imgur.com/9VFIWRH.png)
-
 3) Add the JAR as a module in File --> Project Structure --> Modules.
 
 ![](https://i.imgur.com/VJL9qcZ.png)
