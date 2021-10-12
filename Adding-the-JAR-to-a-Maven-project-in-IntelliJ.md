@@ -20,8 +20,5 @@ The API can be downloaded [here](https://github.com/Preponderous-Software/Ponder
 
 ![](https://i.imgur.com/VJL9qcZ.png)
 
-# Projects Using the External API
-1) [Languages](https://github.com/Preponderous-Software/Languages)
-
 # Integrator Class
 When using this API, I have preferred to use an integrator class to check if the API is available and to get the API itself. Such an integrator is included with the API.
