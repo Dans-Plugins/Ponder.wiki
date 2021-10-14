@@ -1,5 +1,5 @@
 # Services
-There are currently 4 service classes provided by Ponder.
+There are currently 4 service classes provided by Ponder, which can be accessed through the PonderAPI class.
 
 * Command Service
 * Config Service
@@ -7,7 +7,7 @@ There are currently 4 service classes provided by Ponder.
 * Storage Service
 
 # Tools
-There are currently 10 tools provided by Ponder.
+There are currently 10 tools provided by Ponder, which can be accessed through the Toolbox class.
 
 * Argument Parser
 * Block Checker
