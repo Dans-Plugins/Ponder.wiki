@@ -1,6 +1,7 @@
 # Ponder Wiki
 ## Useful Links For Server Owners and Players
 - [What is Ponder?](https://github.com/Preponderous-Software/Ponder/wiki/What-is-this%3F)
+- [Features](https://github.com/Preponderous-Software/Ponder/wiki/Features)
 - [FAQ](https://github.com/Preponderous-Software/Ponder/wiki/FAQ) (coming soon)
 - [Major Version Changes](https://github.com/Preponderous-Software/Ponder/wiki/Major-Version-Changes) (coming soon)
 - [Releases](https://github.com/Preponderous-Software/Ponder/releases)
