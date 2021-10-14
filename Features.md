@@ -21,7 +21,7 @@ There are currently 10 tools provided by Ponder.
 * UUID Checker
 
 # Miscellaneous
-There are currently two miscellaneous classes provided by Ponder.
+There are currently 2 miscellaneous classes provided by Ponder.
 
 - Pair
 - PonderAPI Integrator
