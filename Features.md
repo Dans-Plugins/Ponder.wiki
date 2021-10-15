@@ -1,4 +1,5 @@
-# Services
+# High Level Features
+## Services
 There are currently 4 service classes provided by Ponder, which can be accessed through the Ponder class.
 
 * Command Service
@@ -6,7 +7,7 @@ There are currently 4 service classes provided by Ponder, which can be accessed 
 * Locale Service
 * Storage Service
 
-# Tools
+## Tools
 There are currently 10 tools provided by Ponder, which can be accessed through the Toolbox class.
 
 * Argument Parser
@@ -20,7 +21,7 @@ There are currently 10 tools provided by Ponder, which can be accessed through t
 * Scheduler
 * UUID Checker
 
-# Miscellaneous
+## Miscellaneous
 There are currently 4 miscellaneous classes provided by Ponder.
 
 * AbstractCommand
@@ -28,7 +29,7 @@ There are currently 4 miscellaneous classes provided by Ponder.
 * Pair
 * PonderAPI Integrator
 
-## Modifiers
+### Modifiers
 There are currently 2 modifiers provided by Ponder.
 
 * Cacheable
