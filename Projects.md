@@ -1,2 +1,2 @@
 # Projects Using the Ponder API
-1) [Languages](https://github.com/Preponderous-Software/Languages)
+1) [Language Barriers](https://github.com/Preponderous-Software/Language-Barriers)
