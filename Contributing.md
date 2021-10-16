@@ -15,9 +15,9 @@
 # What should I work on?
 
 ## Guided
-- Want to fix some stuff? You can find bugs to fix [here](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3Abug).
-- Want to improve the library? You can find planned improvements [here](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3Aimprovement).
-- Want to implement a new feature? You can find planned features [here](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3AEpic).
+- Want to fix some stuff? [You can find bugs to fix here](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3Abug).
+- Want to improve the library? [You can find planned improvements here](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3Aimprovement).
+- Want to implement a new feature? [You can find planned features here](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3AEpic).
 
 # Unguided
 - If you find a flaw in the code or a bug, please [create an issue here](https://github.com/Preponderous-Software/Ponder/issues).
