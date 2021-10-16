@@ -1,7 +1,7 @@
 # How can I help?
 
 ## Internal Contributors
-- Clone the project. You can do this with git by typing "git clone https://github.com/Preponderous-Software/Ponder/wiki/Contributing/".
+- Clone the project. You can do this with git by typing "git clone https://github.com/Preponderous-Software/Ponder/".
 - Create a new branch before altering any code.
 - Alter the code.
 - Open a pull request [here](https://github.com/Preponderous-Software/Ponder/pulls).
