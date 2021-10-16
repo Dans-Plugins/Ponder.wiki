@@ -22,7 +22,7 @@ There are currently 10 tools provided by Ponder, which can be accessed through t
 * UUID Checker
 
 ## Miscellaneous
-There are currently 4 miscellaneous classes provided by Ponder.
+There are currently 5 miscellaneous classes provided by Ponder.
 
 * AbstractCommand
 * AbstractExpandedStorageService
