@@ -25,6 +25,7 @@ There are currently 10 tools provided by Ponder, which can be accessed through t
 There are currently 4 miscellaneous classes provided by Ponder.
 
 * AbstractCommand
+* AbstractExpandedStorageService
 * Cache
 * Pair
 * PonderAPI Integrator
