@@ -12,6 +12,9 @@
 3. Alter the code.
 4. [Open a pull request here](https://github.com/Preponderous-Software/Ponder/pulls).
 
+### Questions
+There are a number of issues open which pose a question. Feel free to contribute to [any ongoing discussions](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion).
+
 # What should I work on?
 
 ## Guided
