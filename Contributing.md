@@ -1,16 +1,16 @@
 # How can I help?
 
 ## Internal Contributors
-- Clone the project. You can do this with git by typing "git clone https://github.com/Preponderous-Software/Ponder/".
-- Create a new branch before altering any code.
-- Alter the code.
-- [Open a pull request here](https://github.com/Preponderous-Software/Ponder/pulls).
+1. Clone the project. You can do this with git by typing "git clone https://github.com/Preponderous-Software/Ponder/".
+2. Create a new branch before altering any code.
+3. Alter the code.
+4. [Open a pull request here](https://github.com/Preponderous-Software/Ponder/pulls).
 
 ## External Contributors
-- Fork the project.
-- Create a new branch. (optional)
-- Alter the code.
-- [Open a pull request here](https://github.com/Preponderous-Software/Ponder/pulls).
+1. Fork the project.
+2. Create a new branch. (optional)
+3. Alter the code.
+4. [Open a pull request here](https://github.com/Preponderous-Software/Ponder/pulls).
 
 # What should I work on?
 
