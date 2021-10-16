@@ -11,7 +11,7 @@
 - [Projects](https://github.com/Preponderous-Software/Ponder/wiki/Projects)
 
 ## Project Planning
-- [Contributing](https://github.com/Preponderous-Software/Ponder/wiki/Contributing) (coming soon)
+- [Contributing](https://github.com/Preponderous-Software/Ponder/wiki/Contributing)
 - [Known Bugs](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 - [Planned Features](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3AEpic)
 - [Planned Improvements](https://github.com/Preponderous-Software/Ponder/issues?q=is%3Aopen+is%3Aissue+label%3Aimprovement)
