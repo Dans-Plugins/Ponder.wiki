@@ -34,4 +34,8 @@ There are currently 5 miscellaneous classes provided by Ponder.
 There are currently 2 modifiers provided by Ponder.
 
 * Cacheable
+* Group
+* Lockable
+* PlayerRecord
 * Savable
+* Territory
