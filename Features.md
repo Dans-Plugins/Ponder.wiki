@@ -22,11 +22,13 @@ There are currently 10 tools provided by Ponder, which can be accessed through t
 * UUID Checker
 
 ## Miscellaneous
-There are currently 5 miscellaneous classes provided by Ponder.
+There are currently 7 miscellaneous classes provided by Ponder.
 
 * AbstractCommand
 * AbstractExpandedStorageService
+* AbstractPonderPlugin
 * Cache
+* Group
 * Pair
 * PonderAPI Integrator
 
@@ -34,8 +36,8 @@ There are currently 5 miscellaneous classes provided by Ponder.
 There are currently 6 modifiers provided by Ponder.
 
 * Cacheable
-* Group
+* Diplomatic
+* Feudal
+* Lawful
 * Lockable
-* PlayerRecord
 * Savable
-* Territory
