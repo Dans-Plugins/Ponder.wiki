@@ -31,7 +31,7 @@ There are currently 5 miscellaneous classes provided by Ponder.
 * PonderAPI Integrator
 
 ### Modifiers
-There are currently 2 modifiers provided by Ponder.
+There are currently 6 modifiers provided by Ponder.
 
 * Cacheable
 * Group
