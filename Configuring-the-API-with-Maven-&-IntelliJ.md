@@ -8,15 +8,18 @@ The API can be downloaded [here](https://github.com/Preponderous-Software/Ponder
 1) Copy the JAR into a folder in your project.
 2) Add this to your pom.xml in the dependencies section:
 >
-    <dependency>
-      <groupId>preponderous</groupId>
-      <artifactId>Ponder</artifactId>
-      <version>(version)</version>
-      <scope>system</scope>
-      <systemPath>${project.basedir}/(path-to-JAR)/Ponder-(version).jar</systemPath>
-    </dependency>
+        <dependency>
+            <groupId>preponderous</groupId>
+            <artifactId>ponder</artifactId>
+            <version>v0.5</version>
+            <scope>compile</scope>
+        </dependency>
 
-3) Add the JAR as a module in File --> Project Structure --> Modules.
+3) Run this command to install the JAR to your repository:
+
+`mvn install:install-file -Dfile=<path-to-file> -DgroupId=<group-id> -DartifactId=<artifact-id> -Dversion=<version> -Dpackaging=Jar`
+
+4) Add the JAR as a module in File --> Project Structure --> Modules.
 
 ![](https://i.imgur.com/VJL9qcZ.png)
 
