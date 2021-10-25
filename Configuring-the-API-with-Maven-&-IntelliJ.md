@@ -1,5 +1,5 @@
 # Note
-This API is not recommended for public use, yet.
+This API can be used, but is unstable and likely to change.
 
 # Download
 The API can be downloaded [here](https://github.com/Preponderous-Software/Ponder/releases).
