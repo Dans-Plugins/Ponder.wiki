@@ -19,7 +19,7 @@ The API can be downloaded [here](https://github.com/Preponderous-Software/Ponder
 
 `mvn install:install-file -Dfile=<path-to-file> -DgroupId=<group-id> -DartifactId=<artifact-id> -Dversion=<version> -Dpackaging=Jar`
 
-Replace each value inside <>
+Be sure to replace each placeholder inside <> with the correct value.
 
 4) Add the JAR as a module in File --> Project Structure --> Modules.
 
