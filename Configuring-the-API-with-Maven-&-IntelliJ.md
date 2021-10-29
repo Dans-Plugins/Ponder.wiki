@@ -11,13 +11,13 @@ The API can be downloaded [here](https://github.com/Preponderous-Software/Ponder
         <dependency>
             <groupId>preponderous</groupId>
             <artifactId>ponder</artifactId>
-            <version>v0.5</version>
+            <version>(version)</version>
             <scope>compile</scope>
         </dependency>
 
 3) Run this command to install the JAR to your repository:
 
-`mvn install:install-file -Dfile=<path-to-file> -DgroupId=<group-id> -DartifactId=<artifact-id> -Dversion=<version> -Dpackaging=Jar`
+`mvn install:install-file -Dfile=<path-to-file> -DgroupId=preponderous -DartifactId=ponder -Dversion=<version> -Dpackaging=Jar`
 
 Be sure to replace each placeholder inside <> with the correct value.
 
