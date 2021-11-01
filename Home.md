@@ -7,7 +7,7 @@
 - [Releases](https://github.com/Preponderous-Software/Ponder/releases)
 
 # Useful Links For Developers
-- [Configuration w/ Maven & IntelliJ](https://github.com/Preponderous-Software/Ponder/wiki/Configuring-the-API-with-Maven-&-IntelliJ)
+- [Tutorials](https://github.com/Preponderous-Software/Ponder/wiki/List-of-Tutorials)
 - [Projects](https://github.com/Preponderous-Software/Ponder/wiki/Projects)
 
 ## Project Planning
