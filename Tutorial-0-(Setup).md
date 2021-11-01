@@ -29,3 +29,6 @@ Be sure to replace each placeholder inside <> with the correct value.
 
 ### Integrator Class
 When using this API, I have preferred to use an integrator class to check if the API is available and to get the API itself. Such an integrator is included with the API.
+
+# Next Tutorial
+Check out the next tutorial [here](https://github.com/Preponderous-Software/Ponder/wiki/Tutorial-1-(First-Steps)).
