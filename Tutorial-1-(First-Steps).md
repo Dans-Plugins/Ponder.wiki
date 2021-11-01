@@ -1,7 +1,7 @@
 # Tutorial 1
 ## First Steps
 
-Steps 2-6 should be carried out when the plugin is enabled, inherited from the JavaPlugin class. Example code is provided.
+Steps 2-6 should be carried out when the plugin is enabled. Example code is provided.
 
 1) Extend the AbstractPonderPlugin class.
 ```java
