@@ -1,10 +1,12 @@
-# Note
+# Tutorial 0
+## Setup
+### Note
 This API can be used, but is unstable and likely to change.
 
-# Download
+### Download
 The API can be downloaded [here](https://github.com/Preponderous-Software/Ponder/releases).
 
-# Adding the JAR to a Maven project in IntelliJ
+### Adding the JAR to a Maven project in IntelliJ
 1) Copy the JAR into a folder in your project.
 2) Add this to your pom.xml in the dependencies section:
 >
@@ -25,5 +27,5 @@ Be sure to replace each placeholder inside <> with the correct value.
 
 ![](https://i.imgur.com/VJL9qcZ.png)
 
-# Integrator Class
+### Integrator Class
 When using this API, I have preferred to use an integrator class to check if the API is available and to get the API itself. Such an integrator is included with the API.
