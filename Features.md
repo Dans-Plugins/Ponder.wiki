@@ -1,17 +1,13 @@
-# Outdated
-This page needs to be updated.
-
 # High Level Features
 ## Services
-There are currently 4 service classes provided by Ponder, which can be accessed through the Ponder class.
+There are currently 3 service classes provided by Ponder, which can be accessed through the Ponder class.
 
 * Command Service
 * Config Service
 * Locale Service
-* Storage Service
 
 ## Tools
-There are currently 10 tools provided by Ponder, which can be accessed through the Toolbox class.
+There are currently 9 tools provided by Ponder, which can be accessed through the Toolbox class.
 
 * Argument Parser
 * Block Checker
@@ -21,17 +17,17 @@ There are currently 10 tools provided by Ponder, which can be accessed through t
 * Logger
 * Messenger
 * Permission Checker
-* Scheduler
 * UUID Checker
 
 ## Miscellaneous
-There are currently 7 miscellaneous classes provided by Ponder.
+There are currently 8 miscellaneous classes provided by Ponder.
 
 * AbstractCommand
-* AbstractExpandedStorageService
 * AbstractPonderPlugin
 * Cache
+* ConfigurationFile
 * Group
+* JsonWriterReader
 * Pair
 * PonderAPI Integrator
 
