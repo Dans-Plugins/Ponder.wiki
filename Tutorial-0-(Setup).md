@@ -7,7 +7,7 @@ This API can be used, but is unstable and likely to change.
 The API can be downloaded [here](https://github.com/Preponderous-Software/Ponder/releases).
 
 ### Adding the JAR to a Maven project in IntelliJ
-1) Copy the JAR into a folder in your project.
+1) Copy the JAR into a folder in your project. (be sure to add this to your git repository if you have one)
 2) Add this to your pom.xml in the dependencies section:
 >
         <dependency>
