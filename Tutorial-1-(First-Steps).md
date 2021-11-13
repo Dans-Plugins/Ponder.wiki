@@ -50,8 +50,6 @@ ArrayList<ICommand> commands = new ArrayList<>(Arrays.asList(
 getPonderAPI().getCommandService().initialize(commands, "That command wasn't found.");
 ```
 
-7) Add the onCommand() method.
-
-(TODO: add more here)
+7) Add the onCommand() method. (TODO: add more here)
 
 You're now ready to use the Ponder library!
