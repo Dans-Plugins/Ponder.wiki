@@ -13,6 +13,7 @@ An example of a ponder plugin can be found [here](https://github.com/Preponderou
 9) [ModAssist](https://github.com/dmccoystephenson/ModAssist)
 10) [Medieval Roleplay Engine](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine)
 11) [SimpleSkills](https://github.com/dmccoystephenson/SimpleSkills)
+12) [Medieval Factions](https://github.com/dmccoystephenson/Medieval-Factions)
 
 ## Note
 If you're using Ponder and your project isn't on this list, please let us know!
