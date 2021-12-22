@@ -16,6 +16,7 @@ An example of a ponder plugin can be found [here](https://github.com/Preponderou
 12) [Medieval Factions](https://github.com/dmccoystephenson/Medieval-Factions)
 13) [ChatHub](https://github.com/dmccoystephenson/ChatHub)
 14) [PlayerLore](https://github.com/dmccoystephenson/PlayerLore)
+15) [CombatRegulator](https://github.com/dmccoystephenson/CombatRegulator)
 
 ## Note
 If you're using Ponder and your project isn't on this list, please let us know!
