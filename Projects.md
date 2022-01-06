@@ -1,5 +1,8 @@
 # Example Ponder Plugin
-An example of a ponder plugin can be found [here](https://github.com/Preponderous-Software/ExamplePonderPlugin).
+An example of a Spigot plugin created with Ponder can be found [here](https://github.com/Preponderous-Software/ExamplePonderPlugin).
+
+# Example Ponder Application
+An example of an application created with Ponder can be found [here](https://github.com/dmccoystephenson/Dans-Essentials).
 
 # Projects Using Ponder
 1) [Language Barriers](https://github.com/dmccoystephenson/Language-Barriers)
