@@ -2,7 +2,7 @@
 An example of a Spigot plugin created with Ponder can be found [here](https://github.com/Preponderous-Software/ExamplePonderPlugin).
 
 # Example Ponder Application
-An example of an application created with Ponder can be found [here](https://github.com/dmccoystephenson/Dans-Essentials).
+An example of an application created with Ponder can be found [here](https://github.com/Preponderous-Software/ExamplePonderApplication).
 
 # Projects Using Ponder
 1) [Language Barriers](https://github.com/dmccoystephenson/Language-Barriers)
