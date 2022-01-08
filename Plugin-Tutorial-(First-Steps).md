@@ -1,4 +1,3 @@
-# Tutorial 1
 ## First Steps
 
 Steps 2-6 should be carried out when the plugin is enabled. Example code is provided.
