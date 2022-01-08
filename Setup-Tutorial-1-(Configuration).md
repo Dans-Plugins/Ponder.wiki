@@ -1,4 +1,3 @@
-# Tutorial 0
 ## Setup
 ### Note
 This API can be used, but is unstable and likely to change.
