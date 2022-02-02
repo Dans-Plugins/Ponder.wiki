@@ -1,5 +1,4 @@
-## Packages in Ponder v0.12
-- math
+## Packages
 - minecraft
 - misc
 - networking
