@@ -25,6 +25,7 @@ An example of a Spigot plugin created with Ponder can be found [here](https://gi
 18) [PortalConnect](https://github.com/dmccoystephenson/PortalConnect)
 19) [Dan's Plugins Community Web App](https://github.com/dmccoystephenson/dansplugins-community-web-app)
 20) [Example MF Expansion](https://github.com/Preponderous-Software/Example-MF-Expansion)
+21) [Currencies](https://github.com/dmccoystephenson/Currencies)
 
 ## Note
 If you're using Ponder and your project isn't on this list, please let us know!
