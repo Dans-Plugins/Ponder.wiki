@@ -27,6 +27,8 @@ An example of a Spigot plugin created with Ponder can be found [here](https://gi
 20) [Example MF Expansion](https://github.com/Preponderous-Software/Example-MF-Expansion)
 21) [Currencies](https://github.com/dmccoystephenson/Currencies)
 22) [Fiefs](https://github.com/dmccoystephenson/Fiefs)
+23) [More Recipes](https://github.com/Dans-Plugins/More-Recipes)
+24) [Activity Tracker](https://github.com/Dans-Plugins/Activity-Tracker)
 
 ## Note
 If you're using Ponder and your project isn't on this list, please let us know!
