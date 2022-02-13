@@ -29,6 +29,7 @@ An example of a Spigot plugin created with Ponder can be found [here](https://gi
 22) [Fiefs](https://github.com/dmccoystephenson/Fiefs)
 23) [More Recipes](https://github.com/Dans-Plugins/More-Recipes)
 24) [Activity Tracker](https://github.com/Dans-Plugins/Activity-Tracker)
+25) [War Justification](https://github.com/Dans-Plugins/War-Justification)
 
 ## Note
 If you're using Ponder and your project isn't on this list, please let us know!
