@@ -36,6 +36,7 @@ An example of a Spigot plugin created with Ponder can be found [here](https://gi
 29) [ItemDisabler](https://github.com/Dans-Plugins/ItemDisabler)
 30) [Dan's Plugin Manager](https://github.com/Dans-Plugins/Dans-Plugin-Manager)
 31) [Food Spoilage](https://github.com/Dans-Plugins/FoodSpoilage)
+32) [BackPacks](https://github.com/VoChiDanh/BackPacks)
 
 ## Note
 If you're using Ponder and your project isn't on this list, please let us know!
