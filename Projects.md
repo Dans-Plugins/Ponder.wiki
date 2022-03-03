@@ -38,6 +38,7 @@ An example of a Spigot plugin created with Ponder can be found [here](https://gi
 31) [Food Spoilage](https://github.com/Dans-Plugins/FoodSpoilage)
 32) [BackPacks](https://github.com/VoChiDanh/BackPacks)
 33) [Storage](https://github.com/VoChiDanh/Storage)
+34) [bCore](https://github.com/VoChiDanh/bCore)
 
 ## Note
 If you're using Ponder and your project isn't on this list, please let us know!
