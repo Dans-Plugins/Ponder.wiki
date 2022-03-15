@@ -39,6 +39,7 @@ An example of a Spigot plugin created with Ponder can be found [here](https://gi
 32) [BackPacks](https://github.com/VoChiDanh/BackPacks)
 33) [Storage](https://github.com/VoChiDanh/Storage)
 34) [bCore](https://github.com/VoChiDanh/bCore)
+35) [TestKafkaApp](https://github.com/dmccoystephenson/TestKafkaApp)
 
 ## Note
 If you're using Ponder and your project isn't on this list, please let us know!
