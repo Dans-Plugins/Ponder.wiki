@@ -42,6 +42,7 @@ An example of a Spigot plugin created with Ponder can be found [here](https://gi
 35) [TestKafkaApp](https://github.com/dmccoystephenson/TestKafkaApp)
 36) [PvP](https://github.com/D-x-Z/PvP)
 37) [SoulPoints](https://github.com/D-x-Z/SoulPoints)
+38) [MiniFactions](https://github.com/Dans-Plugins/MiniFactions)
 
 ## Note
 If you're using Ponder and your project isn't on this list, please let us know!
